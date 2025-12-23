@@ -15,9 +15,6 @@ I enjoy understanding how things work internally and constantly pushing myself w
 Soy estudiante de **Ingeniería de Sistemas**, enfocado en el **backend**, bases de datos y sistemas operativos.  
 Me gusta aprender continuamente, enfrentar retos y fortalecer mis conocimientos a través de la práctica.
 
-> 📚 Always learning, always improving.  
-> 🚀 Me motivan los retos y el aprendizaje constante.
-
 ---
 
 ## 🛠️ Technologies & Tools | Tecnologías y herramientas  
