@@ -48,8 +48,6 @@ Me gusta aprender continuamente, enfrentar retos y fortalecer mis conocimientos 
 ---
 
 ## 🎯 Current goals | Objetivos actuales
-
-- Obtener mi **primer trabajo** en el área de desarrollo de software  
 - Fortalecer mi **perfil académico y técnico**
 - Profundizar en backend, bases de datos y sistemas
 - Mejorar buenas prácticas y arquitectura de software
