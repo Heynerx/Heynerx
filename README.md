@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Heyner | Hola, soy Heyner
+# Hi, I'm Heyner | Hola, soy Heyner
 
 🎓 **Systems Engineering Student** at **Universidad Industrial de Santander (UIS)**  
 📍 Bucaramanga, Colombia  
